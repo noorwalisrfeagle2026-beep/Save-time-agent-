@@ -1,0 +1,6 @@
+{
+  "name": "AgentFlow",
+  "description": "Multi-language AI agent webhook automation runner for n8n, Dify, FastAPI, and Make workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
